@@ -2,9 +2,13 @@
 
   <img src="./banner.svg" alt="NateSSG Network & Cloud Console" width="100%" />
 
+  <br/><br/>
+
   <img src="./footer.svg" alt="NateSSG Tech Stack" width="100%" />
 
 </div>
+
+<br/>
 
 <details>
 <summary><b>🛡️ Completed SOC & Blue Team Training (LetsDefend)</b></summary>
