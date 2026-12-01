@@ -44,7 +44,7 @@
   <circle cx="56" cy="17.5" r="5.5" fill="#27c93f" />
   <text x="390" y="21" text-anchor="middle" class="title">natessg@net-ops:~ (10.20.0.1/24 // eu-north-1)</text>
   <circle cx="672" cy="17.5" r="4.5" fill="#3fb950" class="pulse" />
-  <text x="683" y="21" class="title" style="fill:#3fb950;">UP: {{UPTIME}}</text>
+  <text x="683" y="21" class="title" style="fill:#3fb950;">UP: 1,940 days</text>
 
   
   <g transform="translate(625, 42)">
