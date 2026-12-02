@@ -106,7 +106,7 @@
   
   <text x="24" y="60" class="mono"><tspan class="prompt">natessg@node:~$</tspan> <tspan class="cmd">cat skills.conf</tspan></text>
   
-  <text x="24" y="84" class="mono dim">● <tspan class="gold">FOCUS</tspan>      Networking, Cloud Security &amp; Linux // Haaga-Helia UAS</text>
+  <text x="24" y="84" class="mono dim">● <tspan class="gold">FOCUS</tspan>      Networking, Cloud Security &amp; Linux</text>
   <text x="24" y="104" class="mono dim">● <tspan class="gold">NETWORK</tspan>    Cisco NetAcad &amp; Packet Tracer (OSPF, VLANs, STP, ACLs)</text>
   <text x="24" y="124" class="mono dim">● <tspan class="gold">AWS</tspan>        VPC Segmentation, IAM Least Privilege, NACLs, Boto3</text>
   <text x="24" y="144" class="mono dim">● <tspan class="gold">LINUX/VM</tspan>   Linux Admin, SaltStack, Vagrant, VirtualBox</text>
